@@ -1,0 +1,5 @@
+{
+  "name": "Social Content Generator for Video",
+  "description": "An application that takes interview data and generates a comprehensive content package for social media, video descriptions, titles, thumbnails, and more.",
+  "requestFramePermissions": []
+}
